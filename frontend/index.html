@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Appointment Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <!-- Chat Header -->
+      <div class="chat-header">
+        <div class="header-content">
+          <div class="avatar">🤖</div>
+          <div class="header-info">
+            <h2>AI Appointment Assistant</h2>
+            <p class="status">Online</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Messages Area -->
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot-message">
+          <div class="message-content">
+            <p>👋 Hello! I'm your AI appointment assistant. I can help you:</p>
+            <ul>
+              <li>📅 Book new appointments</li>
+              <li>🔄 Reschedule existing appointments</li>
+              <li>❌ Cancel appointments</li>
+              <li>ℹ️ Get information about appointments</li>
+            </ul>
+            <p>How can I help you today?</p>
+          </div>
+          <div class="message-time">Just now</div>
+        </div>
+      </div>
+
+      <!-- Chat Input Area -->
+      <div class="chat-input-container">
+        <div class="chat-input-wrapper">
+          <input
+            type="text"
+            id="messageInput"
+            class="chat-input"
+            placeholder="Type your message..."
+            autocomplete="off"
+          />
+          <button id="sendButton" class="send-button">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M2 21L23 12L2 3V10L17 12L2 14V21Z" fill="currentColor" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
